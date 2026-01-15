@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>검색 결과 - 통합 뉴스 검색 시스템</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="background-globes"></div>
+
+    <header>
+        <a href="index.html" class="logo">
+            <i class="fa-solid fa-newspaper"></i>
+            <h1>News<span>Portal</span></h1>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">검색</a></li>
+                <li><a href="#" class="active">검색 결과</a></li>
+                <li><a href="#">최신 뉴스</a></li>
+                <li><a href="#">아카이브</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="results-header-container">
+            <h2 id="result-title" class="results-info">
+                <span id="query-display">"..."</span> 에 대한 검색 결과
+            </h2>
+            <p id="result-count" style="margin-top: 10px; color: #94a3b8;">
+                총 <span style="color:white; font-weight:bold;">4</span>건의 뉴스가 검색되었습니다.
+            </p>
+        </div>
+
+        <div class="results-list" id="results-container">
+            <!-- Articles will be loaded dynamically via JavaScript -->
+            <div style="text-align: center; color: #94a3b8; padding: 50px;">
+                <i class="fa-solid fa-spinner fa-spin fa-2x"></i>
+                <p style="margin-top: 10px;">데이터를 불러오는 중입니다...</p>
+            </div>
+        </div>
+
+        <div style="margin-top: 50px;">
+            <a href="index.html" class="primary-btn" style="text-decoration: none; display: inline-flex;">
+                <i class="fa-solid fa-rotate-left"></i> 재검색
+            </a>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
